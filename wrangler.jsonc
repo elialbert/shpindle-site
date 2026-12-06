@@ -1,6 +1,11 @@
 {
   "name": "shpindle",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "shpindle.com", "custom_domain": true },
+    { "pattern": "www.shpindle.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "public"
   }
