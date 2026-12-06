@@ -1,26 +1,26 @@
 /* Shpindle — calm, bookish paper-and-ink styles */
 
 :root {
-  --bg: #f7f3eb;
-  --bg-elevated: #fbf8f2;
-  --bg-subtle: #efe9dc;
-  --ink: #211c18;
-  --ink-muted: #5b5248;
-  --ink-faint: #6b6054;
-  --border: #ddd4c4;
-  --border-strong: #c4b7a1;
-  --accent: #8c3b24;
-  --accent-hover: #6c2a18;
-  --accent-soft: rgba(140, 59, 36, 0.08);
+  --bg: #f7f3ec;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #efe9de;
+  --ink: #1f2a36;
+  --ink-muted: #56606b;
+  --ink-faint: #5f6873;
+  --border: #ddd6c8;
+  --border-strong: #c5bcab;
+  --accent: #3f6482;
+  --accent-hover: #2e4c65;
+  --accent-soft: rgba(63, 100, 130, 0.09);
 
-  --phone-bezel: #27221e;
-  --phone-edge: #3e3731;
-  --phone-screen: #fbf8f2;
-  --phone-ink: #25201b;
-  --phone-muted: #6c6154;
+  --phone-bezel: #1f2a36;
+  --phone-edge: #33414f;
+  --phone-screen: #fbf9f5;
+  --phone-ink: #1f2a36;
+  --phone-muted: #5f6873;
   --phone-shadow:
-    0 24px 54px -26px rgba(33, 28, 24, 0.28),
-    0 8px 20px -10px rgba(33, 28, 24, 0.14);
+    0 24px 54px -26px rgba(31, 42, 54, 0.28),
+    0 8px 20px -10px rgba(31, 42, 54, 0.14);
 
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, "Bitstream Charter", Georgia, Cambria, "Times New Roman", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -34,23 +34,23 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #171512;
-    --bg-elevated: #201d19;
-    --bg-subtle: #26221d;
-    --ink: #ece5d8;
-    --ink-muted: #b4aa9a;
-    --ink-faint: #9e9383;
-    --border: #342f28;
-    --border-strong: #4d453b;
-    --accent: #df8666;
-    --accent-hover: #eea286;
-    --accent-soft: rgba(223, 134, 102, 0.13);
+    --bg: #141b22;
+    --bg-elevated: #1d2731;
+    --bg-subtle: #222d38;
+    --ink: #e8edf1;
+    --ink-muted: #9fadb9;
+    --ink-faint: #8e9caa;
+    --border: #2f3c48;
+    --border-strong: #445463;
+    --accent: #e0ae66;
+    --accent-hover: #ecc58c;
+    --accent-soft: rgba(224, 174, 102, 0.13);
 
-    --phone-bezel: #0d0c0a;
-    --phone-edge: #4a433a;
-    --phone-screen: #1e1b17;
-    --phone-ink: #e7dfd1;
-    --phone-muted: #9e9383;
+    --phone-bezel: #0b1015;
+    --phone-edge: #3a4856;
+    --phone-screen: #1a222b;
+    --phone-ink: #e3e9ee;
+    --phone-muted: #8e9caa;
     --phone-shadow:
       0 26px 60px -24px rgba(0, 0, 0, 0.72),
       0 8px 20px -10px rgba(0, 0, 0, 0.45);
@@ -144,28 +144,6 @@ code {
   max-width: var(--container);
   margin-inline: auto;
   padding-inline: clamp(1.25rem, 4vw, 3rem);
-}
-
-/* Drop spindle SVG palette */
-.spindle-shaft {
-  stroke: var(--ink);
-}
-
-.spindle-whorl {
-  fill: var(--ink);
-}
-
-.spindle-yarn {
-  fill: var(--accent);
-}
-
-.spindle-thread {
-  stroke: var(--accent);
-}
-
-.spindle-wrap {
-  stroke: var(--bg);
-  opacity: 0.7;
 }
 
 /* Header */
