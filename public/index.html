@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shpindle — A calm EPUB reader for iPhone</title>
-  <meta name="description" content="Shpindle is a calm EPUB reader for iPhone built to pair with Shpindex, a small self-hosted sync server. No telemetry or ads; inherited AI features are being removed.">
+  <title>Shpindle: opinionated OSS epub reader.</title>
+  <meta name="description" content="Shpindle is an opinionated OSS EPUB reader for iPhone built to pair with Shpindex, a small self-hosted sync server. No telemetry or ads. Clean and simple.">
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -34,8 +34,8 @@
         <div class="hero-copy">
 
           <h1 id="hero-title">Shpindle</h1>
-          <p class="hero-pitch">A calm EPUB reader for iPhone, built to pair with your own self-hosted sync server.</p>
-          <p class="hero-pitch">There is one right way for a reader on a phone to work, and this is it. Shpindle is unapologetically opinionated. If you read the way I do, you&rsquo;ll love it.</p>
+          <p class="hero-pitch">An opinionated open-source epub reader for iPhone, built to pair with your own self-hosted sync server.</p>
+          <p class="hero-pitch">There is one right way for an iphone e-reader to work, and this is it. If you read the way I do, you&rsquo;ll love it. If you don't, fork away.</p>
 
           <div class="hero-actions">
             <a class="cta-link cta-primary" href="https://github.com/elialbert/shpindle">
@@ -68,7 +68,6 @@
               </div>
             </div>
           </div>
-          <figcaption id="phone-caption" class="phone-caption">Full-screen paged reading; the quiet clock and percent read in the margins are coming in the next update.</figcaption>
         </figure>
       </div>
     </section>
@@ -76,7 +75,6 @@
     <section id="reading" class="section section-ruled" aria-labelledby="reading-title">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">The reader</p>
           <h2 id="reading-title">What reading feels like</h2>
           <p class="section-lead">Shpindle is a fork of the open-source <a href="https://github.com/lllyys/vreader">VReader</a>, being trimmed down to a calm, paged EPUB reader on Readium.</p>
         </div>
@@ -86,28 +84,28 @@
             <span class="feature-num" aria-hidden="true">i.</span>
             <div class="feature-body">
               <h3>Paged Readium reading</h3>
-              <p>Turn pages calmly one screen at a time. Shpindle centers on the paged Readium EPUB engine and is steadily trimming away other formats.</p>
+              <p>Turn pages calmly one screen at a time. Shpindle uses the paged Readium EPUB engine.</p>
             </div>
           </li>
           <li class="feature-item">
             <span class="feature-num" aria-hidden="true">ii.</span>
             <div class="feature-body">
               <h3>Literata &amp; quiet margins</h3>
-              <p>Books are set in Literata across a full-screen page, with a quiet clock and percent read in the margins coming in the next update.</p>
+              <p>Books are set in Literata across a full-screen page, with a quiet clock and percent read in the margins.</p>
             </div>
           </li>
           <li class="feature-item">
             <span class="feature-num" aria-hidden="true">iii.</span>
             <div class="feature-body">
-              <h3>A library that matches the page</h3>
-              <p>The library follows the reader theme, so moving between your shelf and an open book stays gentle on the eyes.</p>
+              <h3>Easy on the eyes</h3>
+              <p>I never want my eyes to be blasted with light at night.</p>
             </div>
           </li>
           <li class="feature-item">
             <span class="feature-num" aria-hidden="true">iv.</span>
             <div class="feature-body">
               <h3>Nothing competing with the text</h3>
-              <p>No telemetry and no ads, and the inherited AI features are being removed. Open a book, read as long as you like, and close it when you are done.</p>
+              <p>No telemetry, no ads, and no built in AI.</p>
             </div>
           </li>
         </ol>
@@ -120,7 +118,9 @@
           <p class="eyebrow">Shpindex</p>
           <h2 id="sync-title">Bring your own sync</h2>
           <p><strong>Shpindex</strong> is Shpindle&rsquo;s companion sync server&mdash;a small Python, FastAPI, and Postgres service you run yourself.</p>
-          <p>The server stores your books, reading positions, highlights, and notes on your own machine instead of behind a vendor account. A household can share one library on the server, and there is a basic web UI when you want to browse from a desk. Shpindle does not sync with Shpindex yet&mdash;the iPhone sync client is planned so your reading position can follow you between devices.</p>
+          <p>The server stores your books, reading positions, highlights, and notes on your own machine instead of behind a vendor account. A household can share one library on the server, and there is a basic web UI when you want to browse from a desk.</p>
+          <p>This is built for my family to all have access to a library, read books together, keep all of our progresses, notes, highlights in sync, and see each others' notes and highlights and progress as we read.</p>
+          <p>Shpindex is API-first, which means you can direct your agent to manage it as you wish. It supports full text search across your whole library.<p>
         </div>
 
         <aside class="catalog-card" aria-label="Shpindex technical overview">
@@ -136,15 +136,15 @@
             </div>
             <div class="catalog-row">
               <dt>Sync</dt>
-              <dd>Planned: position sync between devices (app client not built yet)</dd>
+              <dd>Never lose your spot</dd>
             </div>
             <div class="catalog-row">
               <dt>Household</dt>
-              <dd>Shared library (server-side) and a basic web UI</dd>
+              <dd>Shared library and a simple web UI</dd>
             </div>
             <div class="catalog-row">
               <dt>Accounts</dt>
-              <dd>No vendor account</dd>
+              <dd>No vendor account. You host it.</dd>
             </div>
           </dl>
         </aside>
@@ -155,9 +155,8 @@
       <div class="container">
         <div class="status-panel">
           <div class="status-copy">
-            <p class="eyebrow">Personal project</p>
-            <h2 id="status-title">Honest status</h2>
-            <p>Shpindle and Shpindex are public on GitHub, but they are built for one household&rsquo;s personal use. Shpindle is <strong>not</strong> on the App Store, so there is no download button here. Shpindle does not sync with Shpindex yet&mdash;the sync client is planned.</p>
+            <h2 id="status-title">Status</h2>
+            <p>Shpindle and Shpindex are public on GitHub, but they are built for one household&rsquo;s personal use. Shpindle is <strong>not</strong> on the App Store, so there is no download button here. Shpindle is in active development.</p>
           </div>
 
           <div class="repo-cards">
