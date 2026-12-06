@@ -159,6 +159,10 @@ code {
   fill: var(--accent);
 }
 
+.spindle-thread {
+  stroke: var(--accent);
+}
+
 .spindle-wrap {
   stroke: var(--bg);
   opacity: 0.7;
@@ -232,7 +236,7 @@ code {
 
 .hero-mark {
   display: block;
-  width: 28px;
+  width: 56px;
   height: 60px;
 }
 

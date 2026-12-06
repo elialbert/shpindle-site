@@ -15,12 +15,12 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="Shpindle home">
-        <svg class="brand-mark" viewBox="19 4 26 56" width="13" height="28" aria-hidden="true" focusable="false">
-          <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.4" stroke-linecap="round" />
-          <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
-          <path class="spindle-wrap" d="M27 24.4 Q32 26.5 37 24.4" fill="none" stroke-width="1.6" stroke-linecap="round" />
-          <path class="spindle-wrap" d="M24.4 29.8 Q32 32.3 39.6 29.8" fill="none" stroke-width="1.6" stroke-linecap="round" />
-          <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+        <svg class="brand-mark" viewBox="13 9 101 109" width="26" height="28" aria-hidden="true" focusable="false">
+          <path class="spindle-thread" d="M35 58C38 42 50 20 58.5 20c6.5 0 13.5 13 27.5 10.5 11.5-2 19-9.5 25.5-17.5" fill="none" stroke-width="4.2" stroke-linecap="round" />
+          <path class="spindle-shaft" d="M50 114V24a8 8 0 1 1 15.6 2.5" fill="none" stroke-width="5.2" stroke-linecap="round" />
+          <ellipse class="spindle-whorl" cx="50" cy="91" rx="34" ry="4.8" />
+          <path class="spindle-yarn" d="M50 43c10 0 20 12 20 26 0 10-5 17.5-14 18.2q-6 .6-12 0C35 86.5 30 79 30 69c0-14 10-26 20-26Z" />
+          <path class="spindle-wrap" d="M41 51q10 5 20 7m-24 3q13 6 27 8m-27 3q13 6 25 7" fill="none" stroke-width="2.8" stroke-linecap="round" />
         </svg>
         <span class="brand-name">Shpindle</span>
       </a>
@@ -37,17 +37,18 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="hero-emblem">
-            <svg class="hero-mark" viewBox="19 4 26 56" width="28" height="60" role="img" aria-label="Drop spindle mark: a vertical shaft, round whorl, and cone of wound yarn">
-              <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.1" stroke-linecap="round" />
-              <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
-              <path class="spindle-wrap" d="M27 24.4 Q32 26.5 37 24.4" fill="none" stroke-width="1.5" stroke-linecap="round" />
-              <path class="spindle-wrap" d="M24.4 29.8 Q32 32.3 39.6 29.8" fill="none" stroke-width="1.5" stroke-linecap="round" />
-              <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+            <svg class="hero-mark" viewBox="13 9 101 109" width="56" height="60" role="img" aria-label="Drop spindle mark: a hooked shaft and whorl with a cop of spun yarn and a thread drawing away">
+              <path class="spindle-thread" d="M35 58C38 42 50 20 58.5 20c6.5 0 13.5 13 27.5 10.5 11.5-2 19-9.5 25.5-17.5" fill="none" stroke-width="4.2" stroke-linecap="round" />
+              <path class="spindle-shaft" d="M50 114V24a8 8 0 1 1 15.6 2.5" fill="none" stroke-width="5.2" stroke-linecap="round" />
+              <ellipse class="spindle-whorl" cx="50" cy="91" rx="34" ry="4.8" />
+              <path class="spindle-yarn" d="M50 43c10 0 20 12 20 26 0 10-5 17.5-14 18.2q-6 .6-12 0C35 86.5 30 79 30 69c0-14 10-26 20-26Z" />
+              <path class="spindle-wrap" d="M41 51q10 5 20 7m-24 3q13 6 27 8m-27 3q13 6 25 7" fill="none" stroke-width="2.8" stroke-linecap="round" />
             </svg>
           </div>
 
           <h1 id="hero-title">Shpindle</h1>
           <p class="hero-pitch">A calm EPUB reader for iPhone, built to pair with your own self-hosted sync server.</p>
+          <p class="hero-pitch">There is one right way for a reader on a phone to work, and this is it. Shpindle is unapologetically opinionated. If you read the way I do, you&rsquo;ll love it.</p>
 
           <div class="hero-actions">
             <a class="cta-link cta-primary" href="https://github.com/elialbert/shpindle">
@@ -98,7 +99,7 @@
             <span class="feature-num" aria-hidden="true">i.</span>
             <div class="feature-body">
               <h3>Paged Readium reading</h3>
-              <p>Turn pages calmly one screen at a time. Shpindle centers on the paged Readium EPUB engine and is steadily trimming away other formats and extras like TTS.</p>
+              <p>Turn pages calmly one screen at a time. Shpindle centers on the paged Readium EPUB engine and is steadily trimming away other formats.</p>
             </div>
           </li>
           <li class="feature-item">
@@ -202,10 +203,11 @@
       </div>
 
       <p class="footer-signoff">
-        <svg class="footer-mark" viewBox="19 4 26 56" width="10" height="22" aria-hidden="true" focusable="false">
-          <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.8" stroke-linecap="round" />
-          <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
-          <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+        <svg class="footer-mark" viewBox="13 9 101 109" width="20" height="22" aria-hidden="true" focusable="false">
+          <path class="spindle-thread" d="M35 58C38 42 50 20 58.5 20c6.5 0 13.5 13 27.5 10.5 11.5-2 19-9.5 25.5-17.5" fill="none" stroke-width="4.2" stroke-linecap="round" />
+          <path class="spindle-shaft" d="M50 114V24a8 8 0 1 1 15.6 2.5" fill="none" stroke-width="5.2" stroke-linecap="round" />
+          <ellipse class="spindle-whorl" cx="50" cy="91" rx="34" ry="4.8" />
+          <path class="spindle-yarn" d="M50 43c10 0 20 12 20 26 0 10-5 17.5-14 18.2q-6 .6-12 0C35 86.5 30 79 30 69c0-14 10-26 20-26Z" />
         </svg>
         <span>Made for fun.</span>
       </p>
