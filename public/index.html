@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shpindle — A calm EPUB reader for iPhone</title>
+  <meta name="description" content="Shpindle is a calm EPUB reader for iPhone built to pair with Shpindex, a small self-hosted sync server. No telemetry or ads; inherited AI features are being removed.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Shpindle home">
+        <svg class="brand-mark" viewBox="19 4 26 56" width="13" height="28" aria-hidden="true" focusable="false">
+          <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.4" stroke-linecap="round" />
+          <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
+          <path class="spindle-wrap" d="M27 24.4 Q32 26.5 37 24.4" fill="none" stroke-width="1.6" stroke-linecap="round" />
+          <path class="spindle-wrap" d="M24.4 29.8 Q32 32.3 39.6 29.8" fill="none" stroke-width="1.6" stroke-linecap="round" />
+          <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+        </svg>
+        <span class="brand-name">Shpindle</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#reading">Reading</a>
+        <a href="#sync">Sync</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-emblem">
+            <svg class="hero-mark" viewBox="19 4 26 56" width="28" height="60" role="img" aria-label="Drop spindle mark: a vertical shaft, round whorl, and cone of wound yarn">
+              <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.1" stroke-linecap="round" />
+              <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
+              <path class="spindle-wrap" d="M27 24.4 Q32 26.5 37 24.4" fill="none" stroke-width="1.5" stroke-linecap="round" />
+              <path class="spindle-wrap" d="M24.4 29.8 Q32 32.3 39.6 29.8" fill="none" stroke-width="1.5" stroke-linecap="round" />
+              <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+            </svg>
+          </div>
+
+          <h1 id="hero-title">Shpindle</h1>
+          <p class="hero-pitch">A calm EPUB reader for iPhone, built to pair with your own self-hosted sync server.</p>
+
+          <div class="hero-actions">
+            <a class="cta-link cta-primary" href="https://github.com/elialbert/shpindle">
+              <span>Read the code</span>
+              <span class="cta-sub">Shpindle</span>
+            </a>
+            <a class="cta-link cta-secondary" href="https://github.com/elialbert/shpindex">
+              <span>Read the code</span>
+              <span class="cta-sub">Shpindex</span>
+            </a>
+          </div>
+
+          <p class="hero-note">Public on GitHub, built for one household. Not on the App Store.</p>
+        </div>
+
+        <figure class="phone-figure" aria-labelledby="phone-caption">
+          <div class="phone-frame" role="img" aria-label="Illustration of Shpindle on an iPhone displaying a full-screen page of text with the clock reading 9:42 and progress reading 64 percent in the bottom margins">
+            <div class="phone-island" aria-hidden="true"></div>
+            <div class="phone-screen" aria-hidden="true">
+              <div class="book-page">
+                <p class="book-chapter">III · Reading</p>
+                <p class="book-p book-p-first">With a little more deliberation in the choice of their pursuits, all men would perhaps become essentially students and observers, for certainly their nature and destiny are interesting to all alike.</p>
+                <p class="book-p">In accumulating property for ourselves or our posterity, in founding a family or a state, or acquiring fame even, we are mortal; but in dealing with truth we are immortal, and need fear no change nor accident.</p>
+                <p class="book-p">Books must be read as deliberately and reservedly as they were written. It is not enough even to be able to speak the language of that nation by which they are written, for there is a memorable interval between the spoken and the written language, the language heard and the language read.</p>
+                <p class="book-p">The one is commonly transitory, a sound, a tongue, a dialect merely, almost brutish, and we learn it unconsciously, like the brutes, of our mothers. The other is the maturity and experience of that.</p>
+              </div>
+              <div class="page-margins">
+                <span class="margin-clock">9:42</span>
+                <span class="margin-percent">64%</span>
+              </div>
+            </div>
+          </div>
+          <figcaption id="phone-caption" class="phone-caption">Full-screen paged reading; the quiet clock and percent read in the margins are coming in the next update.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="reading" class="section section-ruled" aria-labelledby="reading-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">The reader</p>
+          <h2 id="reading-title">What reading feels like</h2>
+          <p class="section-lead">Shpindle is a fork of the open-source <a href="https://github.com/lllyys/vreader">VReader</a>, being trimmed down to a calm, paged EPUB reader on Readium.</p>
+        </div>
+
+        <ol class="feature-grid">
+          <li class="feature-item">
+            <span class="feature-num" aria-hidden="true">i.</span>
+            <div class="feature-body">
+              <h3>Paged Readium reading</h3>
+              <p>Turn pages calmly one screen at a time. Shpindle centers on the paged Readium EPUB engine and is steadily trimming away other formats and extras like TTS.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-num" aria-hidden="true">ii.</span>
+            <div class="feature-body">
+              <h3>Literata &amp; quiet margins</h3>
+              <p>Books are set in Literata across a full-screen page, with a quiet clock and percent read in the margins coming in the next update.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-num" aria-hidden="true">iii.</span>
+            <div class="feature-body">
+              <h3>A library that matches the page</h3>
+              <p>The library follows the reader theme, so moving between your shelf and an open book stays gentle on the eyes.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-num" aria-hidden="true">iv.</span>
+            <div class="feature-body">
+              <h3>Nothing competing with the text</h3>
+              <p>No telemetry and no ads, and the inherited AI features are being removed. Open a book, read as long as you like, and close it when you are done.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="sync" class="section section-ruled" aria-labelledby="sync-title">
+      <div class="container sync-grid">
+        <div class="sync-copy">
+          <p class="eyebrow">Shpindex</p>
+          <h2 id="sync-title">Bring your own sync</h2>
+          <p><strong>Shpindex</strong> is Shpindle&rsquo;s companion sync server&mdash;a small Python, FastAPI, and Postgres service you run yourself.</p>
+          <p>The server stores your books, reading positions, highlights, and notes on your own machine instead of behind a vendor account. A household can share one library on the server, and there is a basic web UI when you want to browse from a desk. Shpindle does not sync with Shpindex yet&mdash;the iPhone sync client is planned so your reading position can follow you between devices.</p>
+        </div>
+
+        <aside class="catalog-card" aria-label="Shpindex technical overview">
+          <p class="catalog-title">Shpindex · Companion server</p>
+          <dl class="catalog-list">
+            <div class="catalog-row">
+              <dt>Stack</dt>
+              <dd>Python, FastAPI, Postgres</dd>
+            </div>
+            <div class="catalog-row">
+              <dt>Stored by you</dt>
+              <dd>Books, reading positions, highlights, and notes</dd>
+            </div>
+            <div class="catalog-row">
+              <dt>Sync</dt>
+              <dd>Planned: position sync between devices (app client not built yet)</dd>
+            </div>
+            <div class="catalog-row">
+              <dt>Household</dt>
+              <dd>Shared library (server-side) and a basic web UI</dd>
+            </div>
+            <div class="catalog-row">
+              <dt>Accounts</dt>
+              <dd>No vendor account</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="status" class="section section-ruled" aria-labelledby="status-title">
+      <div class="container">
+        <div class="status-panel">
+          <div class="status-copy">
+            <p class="eyebrow">Personal project</p>
+            <h2 id="status-title">Honest status</h2>
+            <p>Shpindle and Shpindex are public on GitHub, but they are built for one household&rsquo;s personal use. Shpindle is <strong>not</strong> on the App Store, so there is no download button here. Shpindle does not sync with Shpindex yet&mdash;the sync client is planned.</p>
+          </div>
+
+          <div class="repo-cards">
+            <a class="repo-card" href="https://github.com/elialbert/shpindle">
+              <span class="repo-label">Shpindle · iPhone reader</span>
+              <span class="repo-path">github.com/elialbert/shpindle</span>
+              <span class="repo-action">Read the code <span aria-hidden="true">&rarr;</span></span>
+            </a>
+
+            <a class="repo-card" href="https://github.com/elialbert/shpindex">
+              <span class="repo-label">Shpindex · Self-hosted sync</span>
+              <span class="repo-path">github.com/elialbert/shpindex</span>
+              <span class="repo-action">Read the code <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-credits">
+        <p>Built on the open-source <a href="https://github.com/lllyys/vreader">VReader</a> project and <a href="https://readium.org/">Readium</a>.</p>
+        <p class="footer-links">
+          <a href="https://github.com/elialbert/shpindle">Shpindle on GitHub</a>
+          <span class="dot" aria-hidden="true">&middot;</span>
+          <a href="https://github.com/elialbert/shpindex">Shpindex on GitHub</a>
+        </p>
+      </div>
+
+      <p class="footer-signoff">
+        <svg class="footer-mark" viewBox="19 4 26 56" width="10" height="22" aria-hidden="true" focusable="false">
+          <line class="spindle-shaft" x1="32" y1="6" x2="32" y2="58" stroke-width="3.8" stroke-linecap="round" />
+          <path class="spindle-yarn" d="M32 13 C35.8 19.5, 41.5 27.5, 41.5 32.4 C41.5 34.6, 37.8 35.8, 32 35.8 C26.2 35.8, 22.5 34.6, 22.5 32.4 C22.5 27.5, 28.2 19.5, 32 13 Z" />
+          <circle class="spindle-whorl" cx="32" cy="44.8" r="8" />
+        </svg>
+        <span>Made for fun.</span>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
