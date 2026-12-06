@@ -34,3 +34,5 @@ Deploy to Cloudflare Workers static assets with:
 ```sh
 npx wrangler deploy
 ```
+
+Deploys automatically from `main` via Cloudflare Workers Builds.
