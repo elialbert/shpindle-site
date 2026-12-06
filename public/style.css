@@ -230,16 +230,6 @@ code {
   gap: clamp(2.5rem, 5vw, 4.5rem);
 }
 
-.hero-emblem {
-  margin-bottom: 1.25rem;
-}
-
-.hero-mark {
-  display: block;
-  width: 56px;
-  height: 60px;
-}
-
 .hero h1 {
   font-size: clamp(2.5rem, 5.2vw, 3.85rem);
   font-weight: 500;
