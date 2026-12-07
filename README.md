@@ -9,6 +9,7 @@ Static one-page marketing site for [shpindle.com](https://shpindle.com), served 
 ├── wrangler.jsonc      # Cloudflare Workers static assets config (serves public/)
 └── public/
     ├── index.html      # Single-page semantic HTML (zero build step, no external assets)
+    ├── phone.js        # Pointer and keyboard paging for the three-page reader demo
     ├── style.css       # Paper-and-ink styles with prefers-color-scheme dark mode
     └── favicon.svg     # Temporary flat drop spindle mark
 ```
