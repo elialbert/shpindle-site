@@ -359,7 +359,7 @@ code {
   transition: none;
 }
 
-/* Quick page turn, triggered once on first scroll. */
+/* Quick page turn: forward on scrolling away from the top, back on returning. */
 .is-turning .phone-pages {
   transition-duration: 240ms;
   transition-timing-function: cubic-bezier(0.5, 0, 0.2, 1);
@@ -367,8 +367,17 @@ code {
 
 .book-page.is-leaving {
   position: relative;
-  transform-origin: left center;
   animation: page-leave 240ms cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.is-turning-forward .book-page.is-leaving {
+  transform-origin: left center;
+  --turn-angle: 28deg;
+}
+
+.is-turning-back .book-page.is-leaving {
+  transform-origin: right center;
+  --turn-angle: -28deg;
 }
 
 .book-page.is-arriving {
@@ -385,9 +394,14 @@ code {
   animation: page-shade 300ms ease-out forwards;
 }
 
+.is-turning-back .book-page.is-arriving::after {
+  inset: 0 0 0 auto;
+  background: linear-gradient(to left, rgb(0 0 0 / 0.18), transparent);
+}
+
 @keyframes page-leave {
   from { transform: perspective(900px) rotateY(0deg); filter: brightness(1); }
-  to { transform: perspective(900px) rotateY(28deg); filter: brightness(0.88); }
+  to { transform: perspective(900px) rotateY(var(--turn-angle, 28deg)); filter: brightness(0.88); }
 }
 
 @keyframes page-shade {

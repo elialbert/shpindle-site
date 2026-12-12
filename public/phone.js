@@ -97,28 +97,43 @@
   });
   select(current);
 
-  // Nudge: on the first page scroll, flip the mockup forward one page.
-  function turnForward() {
-    if (drag || current >= pages.length - 1) return;
+  // Nudge: scrolling away from the top turns the mockup forward a page;
+  // returning to the top turns it back.
+  let turnTimer = null;
+  function turn(step) {
+    const target = current + step;
+    if (drag || target < 0 || target > pages.length - 1) return false;
     const leaving = pages[current];
-    const arriving = pages[current + 1];
-    phone.classList.add('is-turning');
+    const arriving = pages[target];
+    const dir = step > 0 ? 'is-turning-forward' : 'is-turning-back';
+    clearTimeout(turnTimer);
+    pages.forEach(page => page.classList.remove('is-leaving', 'is-arriving'));
+    phone.classList.remove('is-turning-forward', 'is-turning-back');
+    phone.classList.add('is-turning', dir);
     leaving.classList.add('is-leaving');
     arriving.classList.add('is-arriving');
-    select(current + 1);
-    setTimeout(() => {
-      phone.classList.remove('is-turning');
+    select(target);
+    turnTimer = setTimeout(() => {
+      phone.classList.remove('is-turning', dir);
       leaving.classList.remove('is-leaving');
       arriving.classList.remove('is-arriving');
     }, 320);
+    return true;
   }
 
+  const TURN_AT = 400; // px scrolled before the forward turn fires
   const startY = window.scrollY;
-  function onScroll() {
-    // Ignore scroll events from restored positions; wait for real movement.
-    if (Math.abs(window.scrollY - startY) < 2) return;
-    window.removeEventListener('scroll', onScroll);
-    turnForward();
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
+  let turned = false;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (!turned) {
+      // Ignore scroll events from restored positions; wait for real movement.
+      if (Math.abs(y - startY) < 2 || y < TURN_AT) return;
+      turned = true;
+      turn(1);
+    } else if (y <= 2) {
+      turned = false;
+      turn(-1);
+    }
+  }, { passive: true });
 })();
