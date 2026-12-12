@@ -121,14 +121,17 @@
     return true;
   }
 
-  const TURN_AT = 400; // px scrolled before the forward turn fires
+  // px scrolled before the forward turn fires: further on the stacked
+  // mobile layout (matches the 860px breakpoint in style.css).
+  const mobile = window.matchMedia('(max-width: 860px)');
+  const turnAt = () => (mobile.matches ? 400 : 100);
   const startY = window.scrollY;
   let turned = false;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     if (!turned) {
       // Ignore scroll events from restored positions; wait for real movement.
-      if (Math.abs(y - startY) < 2 || y < TURN_AT) return;
+      if (Math.abs(y - startY) < 2 || y < turnAt()) return;
       turned = true;
       turn(1);
     } else if (y <= 2) {
