@@ -96,4 +96,29 @@
     if (drag) finish({ pointerId: drag.id }, true);
   });
   select(current);
+
+  // Nudge: on the first page scroll, flip the mockup forward one page.
+  function turnForward() {
+    if (drag || current >= pages.length - 1) return;
+    const leaving = pages[current];
+    const arriving = pages[current + 1];
+    phone.classList.add('is-turning');
+    leaving.classList.add('is-leaving');
+    arriving.classList.add('is-arriving');
+    select(current + 1);
+    setTimeout(() => {
+      phone.classList.remove('is-turning');
+      leaving.classList.remove('is-leaving');
+      arriving.classList.remove('is-arriving');
+    }, 320);
+  }
+
+  const startY = window.scrollY;
+  function onScroll() {
+    // Ignore scroll events from restored positions; wait for real movement.
+    if (Math.abs(window.scrollY - startY) < 2) return;
+    window.removeEventListener('scroll', onScroll);
+    turnForward();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
 })();

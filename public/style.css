@@ -359,6 +359,42 @@ code {
   transition: none;
 }
 
+/* Quick page turn, triggered once on first scroll. */
+.is-turning .phone-pages {
+  transition-duration: 240ms;
+  transition-timing-function: cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.book-page.is-leaving {
+  position: relative;
+  transform-origin: left center;
+  animation: page-leave 240ms cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.book-page.is-arriving {
+  position: relative;
+}
+
+.book-page.is-arriving::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 18%;
+  pointer-events: none;
+  background: linear-gradient(to right, rgb(0 0 0 / 0.18), transparent);
+  animation: page-shade 300ms ease-out forwards;
+}
+
+@keyframes page-leave {
+  from { transform: perspective(900px) rotateY(0deg); filter: brightness(1); }
+  to { transform: perspective(900px) rotateY(28deg); filter: brightness(0.88); }
+}
+
+@keyframes page-shade {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
 .book-page {
   flex: 0 0 100%;
   min-width: 0;
@@ -808,5 +844,10 @@ code {
   a,
   .phone-pages {
     transition: none;
+  }
+
+  .book-page.is-leaving,
+  .book-page.is-arriving::after {
+    animation: none;
   }
 }
